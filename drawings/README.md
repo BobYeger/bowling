@@ -20,6 +20,9 @@ a dino with its back spikes turned into legs).
 | `jump-game-3-background.webp` | Jump Over the Bad Guys | The background: grey pencil scribbles over the whole page — bunches of long strokes going back and forth with loops at the turns, and fans of sweeping arcs. |
 | `jump-game-4-towers.png` | Jump Over the Bad Guys | The structures you jump up on: green marker boxes stacked one, two and three high, left to right like a staircase. |
 | `jump-game-5-monster-king.webp` | Jump Over the Bad Guys | The monster king who shows up once in a while: a small round pencil head with orange spiky hair, two black curved horns, dot eyes, an orange nose and little teeth; a thin body with blue patches and a maroon sash; blue puffy shorts; long legs (one hatched with a zigzag) on clawed bird feet; and two enormous arms arching over his head, striped with yellow lightning zigzags, ending in a big cloud hand and a smaller one, both with black claws and blue cuffs. |
+| `ice-chase.png` | Ice Chase | A smiling boy with a gun and a taller man swinging a lasso. Both figures are red with teal outlines. Teal marker strokes fill a long pink skating rink. |
+| `cook-restaurant.png` and `cook-house.png` | Rushing Cook | Pink marker floor plans, six customers, cook and cat. |
+| `cook-rules-1.png` and `cook-rules-2.png` | Rushing Cook | Handwritten rules. The designer clarified that you make donuts. The alien is a normal-looking hamburger. See [the game sheet](../design/cook.md). |
 
 Dino Maze was described out loud (speeds 5 and 4 out of ten, a fire dragon, an endless
 maze) and has no drawing. Kelpie Downhill (`ski.html`) was asked for in chat; its "drawing" is

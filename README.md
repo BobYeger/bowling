@@ -1,8 +1,8 @@
-# 🎳⚽🦖🥊🎿🤸 המשחקייה של ב׳3 (The Marker Games)
+# 🎳⚽🦖🥊🎿🤸⛸️🍩 המשחקייה של ב׳3 (The Marker Games)
 
 The game roster is at `/` (index.html), with original artwork and links to every game.
 
-Six games designed by kids, drawn with markers, and brought to life. Every
+Eight games designed by kids, drawn with markers, and brought to life. Every
 game is a page of the same little kit: cel-shaded "marker on paper" rendering, one
 keyboard or a touch pad, one or two players, and a headless test that drives it.
 
@@ -14,6 +14,8 @@ keyboard or a touch pad, one or two players, and a headless test that drives it.
 | 🥊 **חתול ביער** (Punch Game) | `/punch.html` | Stretch-punch the whole forest, dash out of trouble, survive wave after wave. A second cat can join. |
 | 🎿 **רוקרוק בשלג** (Kelpie Downhill) | `/ski.html` | Our real dog, as a 3D model, skis an endless mountain that gets harder zone by zone: follow the groomed lane through the gates (a streak multiplies them), grab the bones, jump the fallen logs, launch off kickers and spin. Three bones, and a golden one now and then. |
 | 🤸 **קופצים מעל הרעים** (Jump Over the Bad Guys) | `/jump.html` | Pick one of three box characters, walk both ways and jump over the bad guys who want to eat you — flipping feet, head, feet, head. Climb the green towers; the cute one double-jumps, the scary one slams down with a roar, the regular one glides on its wing. Once in a while the monster king stomps in and blocks the way: dodge his hands, then climb his sleeping hand and arm and bounce off his head to get over him. A 2D canvas game, not three.js. |
+| ⛸️ **מרדף על הקרח** (Ice Chase) | `/ice.html` | Skate away from the man with the lasso. Dodge the loop and the X-heart for 60 seconds. Grab a plus heart near the man to heal, or swap your ice gun for a flamethrower for ten seconds. |
+| 🍩 **הטבח הזריז** (Rushing Cook) | `/cook.html` | Serve donuts while an alien burger chases the cat that swallowed your recipe. Stop the burger 20 times to win. You have 20 lives. Customers wait while you're home, but the burger can visit there too. |
 
 The drawings the games were built from are in [`drawings/`](drawings/README.md); the
 one-page design sheets ("verb sheets") are in [`design/`](design/README.md).
@@ -38,6 +40,7 @@ links and asset references after a build. The roster content lives in each game'
 
 - **One player:** arrows or WASD to move · **Space** = the action (shoot / head / punch) ·
   **Shift** = dash (punch game) · Enter or Space starts and restarts.
+- **Rushing Cook:** arrows move, E makes or serves a donut, K fires, Q turns, Space shows the recipe, A goes home and B returns. Tap the scene or the actions on the page. Press Esc to pause. Switch English and Hebrew with the bookmark.
 - **Two players** (penalties, punch): player 1 = arrows + Enter + right Shift, player 2 =
   WASD + Space + left Shift.
 - **Touch:** drag on the left half of the screen to move, tap the buttons on the right.
@@ -61,10 +64,13 @@ links and asset references after a build. The roster content lives in each game'
 - `src/main.js`, `pendel.js`, `dino.js`, `punch.js` — one file per game; `src/track.js` is
   the bowling game's endless winding lane (straights and bends, lane coordinates, the
   brown edge-line ribbons).
-- `src/jump.js` + `src/jump-art.js` — the jump game, the one 2D page: a Canvas 2D side-scroller
+- `src/jump.js` + `src/jump-art.js` — the jump game, a Canvas 2D side-scroller
   whose marker art (wobbly boxes, scribble fills, line boil, the pencil-scribble background) is
   drawn in code from the five `drawings/jump-game-*` pages; it uses the kit's HUD, input and audio
   but not `app.js`/three.js.
+- `src/ice.js` + `src/ice-art.js` — the Canvas 2D ice chase. The rink follows marker strokes from
+  `drawings/ice-chase.png`. See `design/ice.md` for the lasso timing and controls.
+- `src/cook.js` + `src/cook/` — Rushing Cook's Canvas 2D notebook, room simulation and hand-drawn art. The game uses the shared audio kit, local fonts and the same simulation hook as the other games.
 - `src/ski.js` — the ski game; Babylon.js (`@babylonjs/core`) instead of three.js because the dog
   model (`src/assets/dog.glb`, see `design/ski.md`) was exported for Babylon, but it uses the kit's
   HUD, input, audio and `?sim` hook like every other page.
